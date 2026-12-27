@@ -1,4 +1,4 @@
-<p align="center"><!--header--><img src="./assets/header.svg" width="100%" alt="Ervin, @ervin-machine. 18 public repos, 30 commits on 16 days in the last year, 69% TypeScript."><!--/header--></p>
+<p align="center"><!--header--><img src="./assets/header.svg" width="100%" alt="Ervin, @ervin-machine. 19 public repos, 35 contributions on 17 days in the last year, 70% TypeScript."><!--/header--></p>
 
 <p align="center"><b>Full-stack developer</b> · TypeScript, React and Node.js</p>
 <p align="center">I build web apps end to end, and I'm writing a language VM in C++.</p>
@@ -22,9 +22,9 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 <!--stats-->
 `DECEMBER 2026`
 
-**18** public repos<br>
-**30** commits in 12 months<br>
-**16** active days
+**19** public repos<br>
+**35** contributions in 12 months<br>
+**17** active days
 <!--/stats-->
 
 </td>
@@ -41,7 +41,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## The tools behind it
 
-<!--languages--><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 69.4%, JavaScript 20.8%, CSS 4.9%, Python 1.7%, HTML 1.4%, C++ 1.0%"><!--/languages-->
+<!--languages--><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 69.7%, JavaScript 22.0%, CSS 3.6%, HTML 1.2%, Python 1.2%, C++ 0.7%"><!--/languages-->
 
 **Also in use:** Redux, Prisma, Redis, Docker
 
@@ -62,13 +62,13 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## Momentum
 
-<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Commits per month, last 12 months: 1, 1, 2, 6, 0, 0, 3, 13, 0, 0, 1, 3"><!--/momentum-->
+<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Contributions per month, last 12 months: 2, 0, 0, 7, 0, 0, 3, 13, 0, 0, 1, 9"><!--/momentum-->
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
 ## The trail behind the work
 
-<!--trail--><img src="./assets/trail.svg" width="100%" alt="30 commits on 16 days in the last 12 months"><!--/trail-->
+<!--trail--><img src="./assets/trail.svg" width="100%" alt="35 contributions on 17 days in the last 12 months"><!--/trail-->
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
