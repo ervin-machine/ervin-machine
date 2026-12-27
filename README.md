@@ -35,7 +35,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## What moves the work
 
-<img src="./assets/focus.svg" width="100%" alt="Current focus: ember, erp-pilot and AdWise">
+<img src="./assets/focus.svg" width="100%" alt="Current focus: ember, erp-pilot and MedicBook">
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
