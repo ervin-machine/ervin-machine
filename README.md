@@ -1,4 +1,4 @@
-<p align="center"><!--header--><img src="./assets/header.svg" width="100%" alt="Ervin, @ervin-machine. 20 public repos, 51 contributions on 20 days in the last year, 60% TypeScript."><!--/header--></p>
+<p align="center"><!--header--><img src="./assets/header.svg" width="100%" alt="Ervin, @ervin-machine. 20 public repos, 52 contributions on 20 days in the last year, 59% TypeScript."><!--/header--></p>
 
 <p align="center"><b>Full-stack developer</b> · TypeScript, React and Node.js</p>
 <p align="center">I build web apps end to end, and I'm writing a language VM in C++.</p>
@@ -23,7 +23,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 `DECEMBER 2026`
 
 **20** public repos<br>
-**51** contributions in 12 months<br>
+**52** contributions in 12 months<br>
 **20** active days
 <!--/stats-->
 
@@ -41,7 +41,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## The tools behind it
 
-<!--languages--><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 60.2%, JavaScript 19.7%, C# 12.2%, CSS 3.3%, C++ 1.8%, Python 1.0%"><!--/languages-->
+<!--languages--><img src="./assets/languages.svg" width="100%" alt="Languages: TypeScript 59.0%, JavaScript 19.3%, C# 13.9%, CSS 3.2%, C++ 1.8%, Python 1.0%"><!--/languages-->
 
 **Also in use:** Redux, Prisma, Redis, Docker
 
@@ -62,13 +62,13 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## Momentum
 
-<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Contributions per month, last 12 months: 2, 0, 0, 7, 0, 0, 3, 13, 6, 0, 1, 19"><!--/momentum-->
+<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Contributions per month, last 12 months: 2, 0, 0, 7, 0, 0, 3, 13, 6, 0, 1, 20"><!--/momentum-->
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
 ## The trail behind the work
 
-<!--trail--><img src="./assets/trail.svg" width="100%" alt="51 contributions on 20 days in the last 12 months"><!--/trail-->
+<!--trail--><img src="./assets/trail.svg" width="100%" alt="52 contributions on 20 days in the last 12 months"><!--/trail-->
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
