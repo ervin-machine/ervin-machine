@@ -20,7 +20,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 <td valign="top">
 
 <!--stats-->
-`DECEMBER 2026`
+`JANUARY 2027`
 
 **20** public repos<br>
 **53** contributions in 12 months<br>
@@ -62,7 +62,7 @@ I work across the whole app: React and Next.js on the front, Express APIs behind
 
 ## Momentum
 
-<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Contributions per month, last 12 months: 2, 0, 0, 7, 0, 0, 3, 13, 6, 0, 1, 21"><!--/momentum-->
+<!--momentum--><img src="./assets/momentum.svg" width="100%" alt="Contributions per month, last 12 months: 0, 0, 7, 0, 0, 3, 13, 6, 0, 1, 21, 0"><!--/momentum-->
 
 <p align="center"><img src="./assets/divider.svg" width="340" alt=""></p>
 
